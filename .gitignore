@@ -102,4 +102,9 @@ dist
 
 # TernJS port file
 .tern-port
-config.bat
+
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
